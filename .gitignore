@@ -53,3 +53,11 @@ dkms.conf
 
 # debug information files
 *.dwo
+# Visual Studio files
+.vs/
+*.user
+*.suo
+Debug/
+Release/
+x64/
+x86/
